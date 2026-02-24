@@ -1,0 +1,30 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI config
+.terraformrc
+terraform.rc
+
+# Sensitive variable files (if any created manually)
+*.auto.tfvars
+secret.tfvars
+
+# Environment files
+.env
+.env.*
+
+# OS
+.DS_Store
